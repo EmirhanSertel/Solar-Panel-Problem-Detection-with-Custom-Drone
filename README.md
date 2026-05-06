@@ -31,7 +31,7 @@ Note: The project is still under development. Stay tuned for upcoming commits an
 
 Feel free to reach out for any questions or collaboration ideas — I’ll be glad to help!
 
-📧 emirhansertel@gmail.com 
+📧 emirhansertelg4@gmail.com 
 🔗 [LinkedIn](https://www.linkedin.com/in/emirhan-sertel-073280379/)
 🐙 [GitHub](https://github.com/EmirhanSertel)
 
@@ -50,7 +50,7 @@ Not: Proje hâlâ geliştirme aşamasındadır. Yeni commit ve iyileştirmeleri 
 
 Herhangi bir sorunuz veya iş birliği fikriniz olursa, benimle iletişime geçebilirsiniz. Yardımcı olmaktan memnuniyet duyarım!
 
-📧 emirhansertel@gmail.com
+📧 emirhansertelg4@gmail.com
 🔗 [LinkedIn](https://www.linkedin.com/in/emirhan-sertel-073280379/)
 🐙 [GitHub](hhttps://github.com/EmirhanSertel)
 
